@@ -99,6 +99,7 @@ Point to the failed `validate_staged_batch` task and the checksum error.
 ### 🗣 SAY
 
 > "What's interesting here is that the only visible error is a checksum mismatch in the validation task. The upstream tasks succeeded, so the error doesn't tell us why the staged data changed or that another run was involved."
+> You are able to use Otto from the CLI. If you like using the Astro IDE, the AI features are powered by Otto. For this demo, we will use the CLI. You can automatically start Otto just by entering astro otto"
 
 ## Launch Otto
 
